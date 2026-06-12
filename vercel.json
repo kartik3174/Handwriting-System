@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "api/**/*.ts": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/admin/samples/:id",
+      "destination": "/api/admin/samples?id=:id"
+    },
+    {
+      "source": "/api/admin/retrain/status",
+      "destination": "/api/admin/retrain-status"
+    },
+    {
+      "source": "/api/admin/model-versions/:id/activate",
+      "destination": "/api/admin/model-versions?id=:id"
+    },
+    {
+      "source": "/((?!api|assets|favicon.ico).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+import { VercelRequest, VercelResponse } from "@vercel/node";
+import { getAnalytics } from "../lib/db";
+
+export default async function handler(
+  req: VercelRequest,
+  res: VercelResponse
+) {
+  if (req.method !== "GET") {
+    res.setHeader("Allow", ["GET"]);
+    return res.status(405).json({ error: `Method ${req.method} Not Allowed` });
+  }
+
+  try {
+    const stats = await getAnalytics();
+    return res.status(200).json(stats);
+  } catch (error: any) {
+    return res.status(500).json({ error: error.message });
+  }
+}
