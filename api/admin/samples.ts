@@ -1,5 +1,5 @@
 import { VercelRequest, VercelResponse } from "@vercel/node";
-import { getSamples, saveSample, deleteSample } from "../../lib/db";
+import { getSamples, saveSample, deleteSample } from "../../lib/db.ts";
 
 export default async function handler(
   req: VercelRequest,

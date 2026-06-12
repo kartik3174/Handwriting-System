@@ -1,5 +1,5 @@
 import { VercelRequest, VercelResponse } from "@vercel/node";
-import { getModelVersions, activateModelVersion } from "../../lib/db";
+import { getModelVersions, activateModelVersion } from "../../lib/db.ts";
 
 export default async function handler(
   req: VercelRequest,

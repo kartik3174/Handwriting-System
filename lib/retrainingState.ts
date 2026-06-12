@@ -1,4 +1,4 @@
-import { addModelVersion } from "./db";
+import { addModelVersion } from "./db.ts";
 
 export interface RetrainingState {
   isTraining: boolean;

@@ -1,5 +1,5 @@
 import { VercelRequest, VercelResponse } from "@vercel/node";
-import { getAnalytics } from "../lib/db";
+import { getAnalytics } from "../lib/db.ts";
 
 export default async function handler(
   req: VercelRequest,

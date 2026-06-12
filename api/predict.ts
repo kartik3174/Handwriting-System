@@ -1,6 +1,6 @@
 import { VercelRequest, VercelResponse } from "@vercel/node";
-import { savePrediction } from "../lib/db";
-import { ai, hasGeminiKey } from "../lib/gemini";
+import { savePrediction } from "../lib/db.ts";
+import { ai, hasGeminiKey } from "../lib/gemini.ts";
 
 export default async function handler(
   req: VercelRequest,
