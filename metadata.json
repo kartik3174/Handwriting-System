@@ -1,0 +1,6 @@
+{
+  "name": "Smart AI Handwriting Recognition System",
+  "description": "A professional AI Handwriting and Digit/Character recognition dashboard with interactive drawing canvas, explainable AI heatmap, realtime statistics, database integration, and Admin retraining portal.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

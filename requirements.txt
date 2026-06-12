@@ -1,0 +1,13 @@
+# Requirements for equivalent Python/Streamlit Offline Neural classification fallback
+streamlit>=1.32.0
+tensorflow>=2.15.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+plotly>=5.18.0
+sqlite3-binary>=0.0.1
+google-generativeai>=0.4.0
+pydantic>=2.5.0
+fastapi>=0.110.0
+uvicorn>=0.28.0
