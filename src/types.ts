@@ -26,6 +26,7 @@ export interface PredictionResponse {
   timestamp: string;
   category: 'digit' | 'uppercase' | 'lowercase' | 'word';
   imageBase64: string;
+  fallbackWarning?: string;
 }
 
 export interface PredictionHistoryItem extends PredictionResponse {
