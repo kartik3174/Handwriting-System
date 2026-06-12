@@ -1,5 +1,5 @@
 import { VercelRequest, VercelResponse } from "@vercel/node";
-import { startRetraining } from "../../lib/retrainingState.ts";
+import { startRetraining } from "../../lib/retrainingState.js";
 
 export default async function handler(
   req: VercelRequest,
